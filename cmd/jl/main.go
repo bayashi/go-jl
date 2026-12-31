@@ -31,6 +31,7 @@ func main() {
 		ShowErr:    o.showErr,
 		SplitTab:   o.splitTab,
 		SplitLF:    o.splitLF,
+		Skip:       o.skip,
 	}
 
 	r := bufio.NewScanner(os.Stdin)
