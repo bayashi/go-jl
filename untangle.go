@@ -37,6 +37,9 @@ func processRecursive(c *processCtx, raw *json.RawMessage) (any, error) {
 		return processObject(c, raw)
 	case charArray:
 		return processArray(c, raw)
+	case '-', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9':
+		// Keep the validated number literal intact instead of rounding it through float64.
+		return json.Number(*raw), nil
 	default:
 		return processValue(c, raw)
 	}
