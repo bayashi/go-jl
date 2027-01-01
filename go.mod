@@ -5,7 +5,7 @@ go 1.26.0
 require (
 	github.com/bayashi/actually v0.39.0
 	github.com/goccy/go-json v0.12.0
-	github.com/spf13/pflag v1.0.5
+	github.com/spf13/pflag v1.1.0
 	golang.org/x/term v0.46.0
 )
 
